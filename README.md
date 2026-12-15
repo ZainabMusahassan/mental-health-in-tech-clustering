@@ -87,6 +87,32 @@ The repository includes the following visual outputs:
 | `cluster_age_profile.csv` | Cluster age profile |
 | `gmm_model_comparison.csv` | GMM model comparison results |
 
+
+### PCA Cluster Visualisation
+
+![PCA Visualisation](pca_clusters.png)
+
+### Employee Cluster Distribution
+
+![Cluster Distribution](cluster_distribution.png)
+
+### Workplace Mental-Health Comparisons
+
+![Comparison 1](question_1.png)
+
+![Comparison 2](question_2.png)
+
+![Comparison 3](question_3.png)
+
+![Comparison 4](question_4.png)
+
+![Comparison 5](question_5.png)
+
+![Comparison 6](question_6.png)
+
+![Comparison 7](question_7.png)
+
+
 ## How to Run the Project
 
 1. Download or clone this repository.
